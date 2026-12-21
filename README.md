@@ -8,7 +8,7 @@ A personal GitHub Actions monitor for Kohinoor Quartz watches on the official HM
 2. Choose a long, random, hard-to-guess topic name (for example, generate one with a password manager). Subscribe to that topic in the ntfy app. Keep the topic private; anyone who knows it may be able to publish messages to it.
 3. In this GitHub repository, open **Settings → Secrets and variables → Actions → New repository secret**.
 4. Create a secret named `NTFY_TOPIC` and paste the exact same topic name as its value.
-5. Open **Actions**, enable workflows if GitHub prompts, select **HMT Kohinoor Stock Monitor**, and run it once manually.
+5. Open **Actions**, enable workflows if GitHub prompts, select **HMT Kohinoor Stock Monitor**, and click **Run workflow**. Tick **Send a test push notification** to verify ntfy first; leave it unticked for a normal stock check.
 
 **Initial scan is deliberately silent:** it records the current known status of each product without sending alerts. Later notifications are sent only for a confirmed out-of-stock → in-stock transition.
 
