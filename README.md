@@ -1,6 +1,6 @@
 # HMT Kohinoor Quartz Stock Alerts
 
-A personal GitHub Actions monitor for Kohinoor Quartz watches on the official HMT Watches store. It checks the ten listed variants every five minutes and sends an ntfy push notification when a product changes from out of stock to in stock.
+A personal GitHub Actions monitor for Kohinoor Quartz watches on the official HMT Watches store. It checks the ten listed variants every 30 minutes and sends an ntfy push notification when a product changes from out of stock to in stock.
 
 ## Setup
 
@@ -18,7 +18,7 @@ Ten Kohinoor Quartz B1 variants are listed in [products.json](products.json). Au
 
 ## Schedule
 
-The workflow uses `*/5 * * * *` (every five minutes, UTC). GitHub scheduled runs are best-effort and may be delayed; exact five-minute delivery is not guaranteed.
+A Cloudflare Worker triggers the GitHub Actions workflow at minute 7 and 37 of every hour (UTC), which is every 30 minutes. GitHub's own cron schedule is disabled to avoid duplicate runs. See [cloudflare/README.md](cloudflare/README.md) for deployment instructions.
 
 ## Safety and behaviour
 
