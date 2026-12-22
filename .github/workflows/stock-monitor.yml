@@ -2,7 +2,7 @@ name: HMT Kohinoor Stock Monitor
 
 on:
   schedule:
-    - cron: "2/5 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       test_notification:
